@@ -1,0 +1,106 @@
+body {
+    text-align: center;
+    margin: 0;
+    font-family: "Libre Baskerville", serif;
+    font-size: large;
+}
+
+.top-container {
+    background-color: #FFFBE9;
+}
+
+h1 {
+    color: #AD8B73;
+    font-family: "Condiment", cursive;
+  font-weight: 400;
+  font-size: 5rem;
+  margin: 0;
+  padding-top: 100px;
+}
+
+h2 {
+    color: #CEAB93;
+    font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+}
+
+h3 {
+    color: #E3CAA5;
+}
+
+.pro {
+    text-decoration: underline;
+}
+
+.Palm-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+hr {
+    margin: 0;
+    border: solid #AD8B73;
+}
+
+.MyPicture {
+    height: 15rem;
+    border-radius: 50%;
+}
+
+.middle-container {
+    margin: 100px 0;
+}
+
+.intro {
+    width: 30%;
+    margin: auto;
+}
+
+.Dots {
+    border: dotted #CEAB93 6px;
+    border-bottom: none;
+    width: 2%;
+    margin: 100px auto;
+}
+
+.Resume {
+    border: solid 8px #AD8B73;
+    border-radius: 50%;
+}
+
+.Skills {
+    display: grid;
+    grid-template-columns: 0.5fr 5fr;
+    grid-template-rows: 0.5fr 1fr;
+    width: 65%;
+    margin: 100px auto 100px auto;
+    row-gap: 2rem;
+    text-align: left;
+}
+
+.Skills > img {
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+}
+
+.ContactMe {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    grid-template-rows: 4fr 0.5fr;
+    width: 65%;
+    margin: 100px auto 100px auto;
+    column-gap: 4rem;
+
+}
+
+.bottom-container {
+    background-color: #CEAB93;
+    padding: 50px 0 30px;
+}
+
+a {
+    color: #AD8B73;
+}
